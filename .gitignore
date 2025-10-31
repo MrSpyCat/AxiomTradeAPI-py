@@ -183,3 +183,8 @@ env/
 **/myenv/
 
 # VS Code / Cursor IDE files
+
+# Private scripts (not tracked in git)
+private_*.py
+private/
+my_*.py
